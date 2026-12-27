@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses
 [semantic versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.3] — 2026-12-27
+
+### Changed
+
+- Dependencies updated, including `cookie` 0.18.4, `tokio` 1.55 and `serde`
+  1.0.230. The image is now built with Rust 1.100.
+
 ## [0.2.2] — 2026-10-09
 
 ### Security
